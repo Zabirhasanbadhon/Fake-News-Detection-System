@@ -1,8 +1,16 @@
 # 📰 Fake News Detection System
 
-<p align="center">   <strong>Machine Learning-Based News Classification Desktop Application</strong> </p>
+<p align="center">
+  <strong>Machine Learning-Based News Classification Desktop Application</strong>
+</p>
 
-<p align="center"><img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10+-blue?logo=python\&logoColor=white)" /><img src="[https://img.shields.io/badge/GUI-Tkinter-orange](https://img.shields.io/badge/GUI-Tkinter-orange)" />   <img src="[https://img.shields.io/badge/NLP-TF--IDF-blueviolet](https://img.shields.io/badge/NLP-TF--IDF-blueviolet)" /><img src="[https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white](https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite\&logoColor=white)" /></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GUI-Tkinter-orange" />
+  <img src="https://img.shields.io/badge/NLP-TF--IDF-blueviolet" />
+  <img src="https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white" />
+</p>
 
 
 
