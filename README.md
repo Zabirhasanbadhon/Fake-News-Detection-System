@@ -20,8 +20,8 @@
 
 The **Fake News Detection System** is a Python-based desktop application that uses Natural Language Processing (NLP) and machine learning to classify news headlines and articles as:
 
-- \<badge color="success">Potentially Real\</badge>
-- \<badge color="danger">Potentially Fake\</badge>
+- <badge color="success">Potentially Real</badge>
+- <badge color="danger">Potentially Fake</badge>
 
 Built with **Python, Tkinter, and scikit-learn**, the application analyzes linguistic patterns learned from a training dataset to identify similarities with previously observed news content.
 
