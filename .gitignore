@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Project runtime data (large / private / regenerated)
+dataset/*.csv
+dataset/*.json
+models/*.pkl
+models/*.json
+models/candidates/
+database/*.db
+reports/*
+logs/*
+app_settings.json
+
+# Keep folder placeholders
+!dataset/.gitkeep
+!models/.gitkeep
+!database/.gitkeep
+!reports/.gitkeep
+!logs/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

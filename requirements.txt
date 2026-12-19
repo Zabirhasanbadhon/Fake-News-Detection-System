@@ -1,0 +1,11 @@
+# Core libraries (versions tested: see README). Tkinter, sqlite3, json, csv, re,
+# logging, pathlib and datetime come with the standard Python installer.
+pandas>=2.0,<4.0
+numpy>=1.24,<3.0
+scikit-learn>=1.3,<2.0
+matplotlib>=3.7,<4.0
+Pillow>=10.0
+joblib>=1.3,<2.0
+reportlab>=4.0,<6.0
+# Optional: only needed for automatic Kaggle download (see README)
+# kagglehub>=0.3
