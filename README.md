@@ -1,4 +1,8 @@
-# 📰 Fake News Detection System
+<p align="center">
+  
+  # 📰 Fake News Detection System
+
+  </p>
 
 <p align="center">
   <strong>Machine Learning-Based News Classification Desktop Application</strong>
