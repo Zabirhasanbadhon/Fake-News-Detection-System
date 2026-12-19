@@ -1,8 +1,6 @@
 <p align="center">
-  
-  # 📰 Fake News Detection System
-
-  </p>
+  <img src="https://img.shields.io/badge/-%F0%9F%93%B0%20Fake%20News%20Detection%20System-0f1117?style=for-the-badge" alt="Fake News Detection System" />
+</p>
 
 <p align="center">
   <strong>Machine Learning-Based News Classification Desktop Application</strong>
